@@ -1,0 +1,11 @@
+node_modules/
+dist/
+*.db
+*.db-wal
+*.db-shm
+.code-tracer/
+.code-tracer.lock
+.code-tracer.lock.lock/
+.code-tracer.db
+.mcp.json
+coverage/
